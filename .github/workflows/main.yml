@@ -1,0 +1,5 @@
+name: nombre del proyecto 
+jobs :
+programar:
+runs-on: ubuntu-lastest
+run : echo "hola" 
